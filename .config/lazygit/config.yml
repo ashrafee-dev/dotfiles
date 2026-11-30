@@ -14,5 +14,8 @@ gui:
 git:
   diffRenderers:
     - type: stdinFilter
-      command: delta --dark --syntax-theme="Catppuccin Mocha" --true-color=always --paging=never
+      command: >-
+        delta --dark --syntax-theme="Catppuccin Mocha" --true-color=always --paging=never
+        --minus-style='syntax "#302838"' --plus-style='syntax "#25343b"'
+        --minus-emph-style='syntax "#493344"' --plus-emph-style='syntax "#32494b"'
       colorArg: always
