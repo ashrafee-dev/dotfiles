@@ -33,6 +33,14 @@ link() {
 }
 
 link "$repo/.config/nvim" "$config/nvim" config/nvim
+if [ "$(uname -s)" = Darwin ] && [ -z "${XDG_CONFIG_HOME:-}" ]; then
+  lazygit_config="$HOME/Library/Application Support/lazygit/config.yml"
+  lazygit_label="lazygit/config.yml"
+else
+  lazygit_config="$config/lazygit/config.yml"
+  lazygit_label="config/lazygit/config.yml"
+fi
+link "$repo/.config/lazygit/config.yml" "$lazygit_config" "$lazygit_label"
 if ! "$dry_run"; then chmod +x "$repo/dotfiles.sh"; fi
 link "$repo/dotfiles.sh" "$HOME/.local/bin/dotfiles" bin/dotfiles
 # Add only an idempotent PATH line; preserve existing shell customizations.
