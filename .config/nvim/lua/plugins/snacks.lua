@@ -6,7 +6,8 @@ return {
       toggles = {
         dim = false,
         diagnostics = true,
-        inlay_hints = true,
+        -- Neovim 0.12 can crash while drawing stale LSP hint positions.
+        inlay_hints = false,
       },
       show = {
         statusline = true,
