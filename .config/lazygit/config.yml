@@ -1,3 +1,16 @@
+gui:
+  nerdFontsVersion: "3"
+  # Match the Tokyo Night Moon theme supplied by LazyVim's Snacks integration.
+  theme:
+    activeBorderColor: ["#ff966c", "bold"]
+    inactiveBorderColor: ["#589ed7"]
+    searchingActiveBorderColor: ["#ff966c", "bold"]
+    optionsTextColor: ["#82aaff"]
+    selectedLineBgColor: ["#2d3f76"]
+    cherryPickedCommitBgColor: ["#c099ff"]
+    cherryPickedCommitFgColor: ["#82aaff"]
+    unstagedChangesColor: ["#c53b53"]
+    defaultFgColor: ["#c8d3f5"]
 git:
   diffRenderers:
     - type: stdinFilter
