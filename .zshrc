@@ -94,7 +94,6 @@ source $ZSH/oh-my-zsh.sh
 # else
 #   export EDITOR='nvim'
 # fi
-cd Mahdi
 # Compilation flags
 # export ARCHFLAGS="-arch $(uname -m)"
 
